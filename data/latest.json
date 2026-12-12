@@ -2,28 +2,28 @@
   "325864133": {
     "name": "飞天闪客",
     "uid": "325864133",
-    "title": "【闪客】英伟达 CUDA 在 GitHub 被开源了？两大 AI 顶刊文章精读！信息背面～",
-    "link": "https://www.bilibili.com/video/BV1trCgzTE5k",
-    "pub_date": "2026-12-06 14:00:16 UTC",
+    "title": "",
+    "link": "",
+    "pub_date": "",
     "video_id": "BV1trCgzTE5k",
-    "cover": "http://i1.hdslb.com/bfs/archive/bcf522ea0b9a3f9266396fbf5a52e3b19fa9945b.jpg",
-    "checked_at": "2026-12-11 12:26:37 UTC",
+    "cover": "",
+    "checked_at": "2026-12-12 12:36:12 UTC",
     "updated_at": "2026-12-11 12:26:37 UTC",
-    "is_new": true,
-    "fetch_error": false
+    "is_new": false,
+    "fetch_error": true
   },
   "367678065": {
     "name": "费曼学徒冬瓜",
     "uid": "367678065",
-    "title": "",
-    "link": "",
-    "pub_date": "",
-    "video_id": "BV1WHxx65EML",
-    "cover": "",
-    "checked_at": "2026-12-11 12:26:37 UTC",
-    "updated_at": "2026-11-11 03:19:29 UTC",
-    "is_new": false,
-    "fetch_error": true
+    "title": "本地模型必然是趋势，部署方法千万条，原理就一条",
+    "link": "https://www.bilibili.com/video/BV17wC3zXEos",
+    "pub_date": "2026-12-06 13:14:52 UTC",
+    "video_id": "BV17wC3zXEos",
+    "cover": "http://i2.hdslb.com/bfs/archive/2628e84c46c78254258decd2cdbe49cce1e034e0.jpg",
+    "checked_at": "2026-12-12 12:36:12 UTC",
+    "updated_at": "2026-12-12 12:36:12 UTC",
+    "is_new": true,
+    "fetch_error": false
   },
   "3546981949507978": {
     "name": "畅想EidolaAI",
@@ -33,7 +33,7 @@
     "pub_date": "",
     "video_id": "BV15yGC6LEVw",
     "cover": "",
-    "checked_at": "2026-12-11 12:26:37 UTC",
+    "checked_at": "2026-12-12 12:36:12 UTC",
     "updated_at": "2026-07-27 12:23:37 UTC",
     "is_new": false,
     "fetch_error": true
@@ -46,7 +46,7 @@
     "pub_date": "",
     "video_id": "BV1dw526tEMA",
     "cover": "",
-    "checked_at": "2026-12-11 12:26:37 UTC",
+    "checked_at": "2026-12-12 12:36:12 UTC",
     "updated_at": "2026-07-27 12:23:37 UTC",
     "is_new": false,
     "fetch_error": true
@@ -59,7 +59,7 @@
     "pub_date": "",
     "video_id": "BV1BTWH6nEXA",
     "cover": "",
-    "checked_at": "2026-12-11 12:26:37 UTC",
+    "checked_at": "2026-12-12 12:36:12 UTC",
     "updated_at": "2026-11-12 04:30:06 UTC",
     "is_new": false,
     "fetch_error": true
@@ -72,7 +72,7 @@
     "pub_date": "",
     "video_id": "BV1HoHQ6rEH7",
     "cover": "",
-    "checked_at": "2026-12-11 12:26:37 UTC",
+    "checked_at": "2026-12-12 12:36:12 UTC",
     "updated_at": "2026-10-09 03:15:18 UTC",
     "is_new": false,
     "fetch_error": true
@@ -85,7 +85,7 @@
     "pub_date": "",
     "video_id": "BV1f98M6AEeg",
     "cover": "",
-    "checked_at": "2026-12-11 12:26:37 UTC",
+    "checked_at": "2026-12-12 12:36:12 UTC",
     "updated_at": "2026-08-26 00:29:43 UTC",
     "is_new": false,
     "fetch_error": true
