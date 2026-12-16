@@ -7,7 +7,7 @@
     "pub_date": "",
     "video_id": "BV1trCgzTE5k",
     "cover": "",
-    "checked_at": "2026-12-13 10:25:43 UTC",
+    "checked_at": "2026-12-16 10:23:33 UTC",
     "updated_at": "2026-12-11 12:26:37 UTC",
     "is_new": false,
     "fetch_error": true
@@ -20,7 +20,7 @@
     "pub_date": "",
     "video_id": "BV17wC3zXEos",
     "cover": "",
-    "checked_at": "2026-12-13 10:25:43 UTC",
+    "checked_at": "2026-12-16 10:23:33 UTC",
     "updated_at": "2026-12-12 12:36:12 UTC",
     "is_new": false,
     "fetch_error": true
@@ -28,15 +28,15 @@
   "3546981949507978": {
     "name": "畅想EidolaAI",
     "uid": "3546981949507978",
-    "title": "CVPR走马观花01：十年发展",
-    "link": "https://www.bilibili.com/video/BV15yGC6LEVw",
-    "pub_date": "2026-05-27 01:16:34 UTC",
+    "title": "",
+    "link": "",
+    "pub_date": "",
     "video_id": "BV15yGC6LEVw",
-    "cover": "http://i0.hdslb.com/bfs/archive/70591c56ef8c67bd50740b5bc97e0be6e2b3b87a.jpg",
-    "checked_at": "2026-12-13 10:25:43 UTC",
+    "cover": "",
+    "checked_at": "2026-12-16 10:23:33 UTC",
     "updated_at": "2026-07-27 12:23:37 UTC",
     "is_new": false,
-    "fetch_error": false
+    "fetch_error": true
   },
   "661890559": {
     "name": "木乔_Mokio",
@@ -46,7 +46,7 @@
     "pub_date": "2026-05-13 17:17:22 UTC",
     "video_id": "BV1dw526tEMA",
     "cover": "http://i0.hdslb.com/bfs/archive/ccd46b63ab9c2cfc1aa472b79af496cbdbfbdea1.jpg",
-    "checked_at": "2026-12-13 10:25:43 UTC",
+    "checked_at": "2026-12-16 10:23:33 UTC",
     "updated_at": "2026-07-27 12:23:37 UTC",
     "is_new": false,
     "fetch_error": false
@@ -59,7 +59,7 @@
     "pub_date": "",
     "video_id": "BV1BTWH6nEXA",
     "cover": "",
-    "checked_at": "2026-12-13 10:25:43 UTC",
+    "checked_at": "2026-12-16 10:23:33 UTC",
     "updated_at": "2026-11-12 04:30:06 UTC",
     "is_new": false,
     "fetch_error": true
@@ -72,7 +72,7 @@
     "pub_date": "",
     "video_id": "BV1HoHQ6rEH7",
     "cover": "",
-    "checked_at": "2026-12-13 10:25:43 UTC",
+    "checked_at": "2026-12-16 10:23:33 UTC",
     "updated_at": "2026-10-09 03:15:18 UTC",
     "is_new": false,
     "fetch_error": true
@@ -85,7 +85,7 @@
     "pub_date": "",
     "video_id": "BV1f98M6AEeg",
     "cover": "",
-    "checked_at": "2026-12-13 10:25:43 UTC",
+    "checked_at": "2026-12-16 10:23:33 UTC",
     "updated_at": "2026-08-26 00:29:43 UTC",
     "is_new": false,
     "fetch_error": true
