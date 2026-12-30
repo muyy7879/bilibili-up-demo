@@ -2,15 +2,15 @@
   "325864133": {
     "name": "飞天闪客",
     "uid": "325864133",
-    "title": "",
-    "link": "",
-    "pub_date": "",
-    "video_id": "BV1trCgzTE5k",
-    "cover": "",
-    "checked_at": "2026-12-22 04:31:41 UTC",
-    "updated_at": "2026-12-11 12:26:37 UTC",
-    "is_new": false,
-    "fetch_error": true
+    "title": "【闪客】有了 AI 之后的一种全新学习方法，简单有趣有效",
+    "link": "https://www.bilibili.com/video/BV1or2TznE2J",
+    "pub_date": "2026-12-29 06:03:14 UTC",
+    "video_id": "BV1or2TznE2J",
+    "cover": "http://i1.hdslb.com/bfs/archive/59314a3d0fe5970ef06caf77618849c8f21ac93f.jpg",
+    "checked_at": "2026-12-30 03:52:25 UTC",
+    "updated_at": "2026-12-30 03:52:25 UTC",
+    "is_new": true,
+    "fetch_error": false
   },
   "367678065": {
     "name": "费曼学徒冬瓜",
@@ -20,7 +20,7 @@
     "pub_date": "",
     "video_id": "BV17wC3zXEos",
     "cover": "",
-    "checked_at": "2026-12-22 04:31:41 UTC",
+    "checked_at": "2026-12-30 03:52:25 UTC",
     "updated_at": "2026-12-12 12:36:12 UTC",
     "is_new": false,
     "fetch_error": true
@@ -33,7 +33,7 @@
     "pub_date": "",
     "video_id": "BV15yGC6LEVw",
     "cover": "",
-    "checked_at": "2026-12-22 04:31:41 UTC",
+    "checked_at": "2026-12-30 03:52:25 UTC",
     "updated_at": "2026-07-27 12:23:37 UTC",
     "is_new": false,
     "fetch_error": true
@@ -46,7 +46,7 @@
     "pub_date": "",
     "video_id": "BV1dw526tEMA",
     "cover": "",
-    "checked_at": "2026-12-22 04:31:41 UTC",
+    "checked_at": "2026-12-30 03:52:25 UTC",
     "updated_at": "2026-07-27 12:23:37 UTC",
     "is_new": false,
     "fetch_error": true
@@ -54,28 +54,28 @@
   "1815948385": {
     "name": "马克的技术工作坊",
     "uid": "1815948385",
-    "title": "带你本地部署 Qwen4-35B-A3B，从选版本、调参数到写代码，一次全部解释清楚！五年前的 MacBook Pro 也能跑起来",
-    "link": "https://www.bilibili.com/video/BV1RUUMzHETs",
-    "pub_date": "2026-12-15 14:44:29 UTC",
+    "title": "",
+    "link": "",
+    "pub_date": "",
     "video_id": "BV1RUUMzHETs",
-    "cover": "http://i2.hdslb.com/bfs/archive/84f4ee417f86d1ae9a480b795e73c1fbbc37a32f.jpg",
-    "checked_at": "2026-12-22 04:31:41 UTC",
+    "cover": "",
+    "checked_at": "2026-12-30 03:52:25 UTC",
     "updated_at": "2026-12-22 04:31:41 UTC",
-    "is_new": true,
-    "fetch_error": false
+    "is_new": false,
+    "fetch_error": true
   },
   "85379230": {
     "name": "狡猾的哈基",
     "uid": "85379230",
-    "title": "【中文配音】Learning Harness 用于学习任何知识的Agent框架",
-    "link": "https://www.bilibili.com/video/BV1u1kbzWEw1",
-    "pub_date": "2026-12-05 02:30:21 UTC",
+    "title": "",
+    "link": "",
+    "pub_date": "",
     "video_id": "BV1u1kbzWEw1",
-    "cover": "http://i1.hdslb.com/bfs/archive/9db560f49cc781a51f6ceba197bd49119b71dab5.jpg",
-    "checked_at": "2026-12-22 04:31:41 UTC",
+    "cover": "",
+    "checked_at": "2026-12-30 03:52:25 UTC",
     "updated_at": "2026-12-22 04:31:41 UTC",
-    "is_new": true,
-    "fetch_error": false
+    "is_new": false,
+    "fetch_error": true
   },
   "517221395": {
     "name": "ZOMI酱",
@@ -85,7 +85,7 @@
     "pub_date": "",
     "video_id": "BV1f98M6AEeg",
     "cover": "",
-    "checked_at": "2026-12-22 04:31:41 UTC",
+    "checked_at": "2026-12-30 03:52:25 UTC",
     "updated_at": "2026-08-26 00:29:43 UTC",
     "is_new": false,
     "fetch_error": true
